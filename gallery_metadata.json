@@ -1,0 +1,302 @@
+[
+  {
+    "id": "wang_flower_01",
+    "title": "Red Rose in Blossom",
+    "category": "WANG - Flowers",
+    "tags": [
+      "flower",
+      "rose",
+      "red",
+      "blossom",
+      "nature"
+    ],
+    "primary_color": [
+      220,
+      20,
+      60
+    ],
+    "secondary_color": [
+      34,
+      139,
+      34
+    ],
+    "shape": "rose",
+    "filename": "wang_flower_01.jpg",
+    "image_url": "/static/gallery/wang_flower_01.jpg"
+  },
+  {
+    "id": "wang_flower_02",
+    "title": "Yellow Sunflower Meadow",
+    "category": "WANG - Flowers",
+    "tags": [
+      "flower",
+      "sunflower",
+      "yellow",
+      "meadow",
+      "summer"
+    ],
+    "primary_color": [
+      255,
+      215,
+      0
+    ],
+    "secondary_color": [
+      139,
+      69,
+      19
+    ],
+    "shape": "sunflower",
+    "filename": "wang_flower_02.jpg",
+    "image_url": "/static/gallery/wang_flower_02.jpg"
+  },
+  {
+    "id": "wang_animal_01",
+    "title": "African Elephant in Savanna",
+    "category": "WANG - Animals",
+    "tags": [
+      "animal",
+      "elephant",
+      "savanna",
+      "wildlife",
+      "safari"
+    ],
+    "primary_color": [
+      112,
+      128,
+      144
+    ],
+    "secondary_color": [
+      218,
+      165,
+      32
+    ],
+    "shape": "elephant",
+    "filename": "wang_animal_01.jpg",
+    "image_url": "/static/gallery/wang_animal_01.jpg"
+  },
+  {
+    "id": "wang_animal_02",
+    "title": "Bengal Tiger in Jungle",
+    "category": "WANG - Animals",
+    "tags": [
+      "animal",
+      "tiger",
+      "orange",
+      "stripes",
+      "wildlife"
+    ],
+    "primary_color": [
+      255,
+      140,
+      0
+    ],
+    "secondary_color": [
+      47,
+      79,
+      79
+    ],
+    "shape": "tiger",
+    "filename": "wang_animal_02.jpg",
+    "image_url": "/static/gallery/wang_animal_02.jpg"
+  },
+  {
+    "id": "wang_landscape_01",
+    "title": "Snowy Mountain Peak at Sunset",
+    "category": "WANG - Landscapes",
+    "tags": [
+      "landscape",
+      "mountain",
+      "snow",
+      "sunset",
+      "sky"
+    ],
+    "primary_color": [
+      75,
+      0,
+      130
+    ],
+    "secondary_color": [
+      255,
+      127,
+      80
+    ],
+    "shape": "mountain",
+    "filename": "wang_landscape_01.jpg",
+    "image_url": "/static/gallery/wang_landscape_01.jpg"
+  },
+  {
+    "id": "wang_landscape_02",
+    "title": "Tropical Ocean Beach & Palms",
+    "category": "WANG - Landscapes",
+    "tags": [
+      "landscape",
+      "beach",
+      "ocean",
+      "blue",
+      "palm"
+    ],
+    "primary_color": [
+      0,
+      191,
+      255
+    ],
+    "secondary_color": [
+      240,
+      230,
+      140
+    ],
+    "shape": "beach",
+    "filename": "wang_landscape_02.jpg",
+    "image_url": "/static/gallery/wang_landscape_02.jpg"
+  },
+  {
+    "id": "wang_building_01",
+    "title": "Ancient Greek Temple Ruins",
+    "category": "WANG - Buildings",
+    "tags": [
+      "building",
+      "temple",
+      "architecture",
+      "ancient",
+      "stone"
+    ],
+    "primary_color": [
+      205,
+      133,
+      63
+    ],
+    "secondary_color": [
+      135,
+      206,
+      235
+    ],
+    "shape": "temple",
+    "filename": "wang_building_01.jpg",
+    "image_url": "/static/gallery/wang_building_01.jpg"
+  },
+  {
+    "id": "wang_building_02",
+    "title": "Modern Glass Skyscraper",
+    "category": "WANG - Buildings",
+    "tags": [
+      "building",
+      "skyscraper",
+      "city",
+      "glass",
+      "modern"
+    ],
+    "primary_color": [
+      70,
+      130,
+      180
+    ],
+    "secondary_color": [
+      192,
+      192,
+      192
+    ],
+    "shape": "skyscraper",
+    "filename": "wang_building_02.jpg",
+    "image_url": "/static/gallery/wang_building_02.jpg"
+  },
+  {
+    "id": "imageclef_med_01",
+    "title": "Chest X-Ray Radiograph",
+    "category": "ImageCLEF - Medical",
+    "tags": [
+      "medical",
+      "x-ray",
+      "chest",
+      "lungs",
+      "radiology"
+    ],
+    "primary_color": [
+      30,
+      30,
+      30
+    ],
+    "secondary_color": [
+      220,
+      220,
+      220
+    ],
+    "shape": "xray",
+    "filename": "imageclef_med_01.jpg",
+    "image_url": "/static/gallery/imageclef_med_01.jpg"
+  },
+  {
+    "id": "imageclef_med_02",
+    "title": "Brain MRI Scan Cross Section",
+    "category": "ImageCLEF - Medical",
+    "tags": [
+      "medical",
+      "mri",
+      "brain",
+      "neuro",
+      "scan"
+    ],
+    "primary_color": [
+      20,
+      20,
+      35
+    ],
+    "secondary_color": [
+      180,
+      200,
+      220
+    ],
+    "shape": "mri",
+    "filename": "imageclef_med_02.jpg",
+    "image_url": "/static/gallery/imageclef_med_02.jpg"
+  },
+  {
+    "id": "imageclef_urban_01",
+    "title": "Futuristic Cyberpunk Street",
+    "category": "ImageCLEF - Urban",
+    "tags": [
+      "urban",
+      "cyberpunk",
+      "neon",
+      "city",
+      "night"
+    ],
+    "primary_color": [
+      255,
+      0,
+      128
+    ],
+    "secondary_color": [
+      0,
+      255,
+      255
+    ],
+    "shape": "cyberpunk",
+    "filename": "imageclef_urban_01.jpg",
+    "image_url": "/static/gallery/imageclef_urban_01.jpg"
+  },
+  {
+    "id": "wang_artifact_01",
+    "title": "Golden Egyptian Mask Artifact",
+    "category": "WANG - Artifacts",
+    "tags": [
+      "artifact",
+      "gold",
+      "egyptian",
+      "ancient",
+      "museum"
+    ],
+    "primary_color": [
+      218,
+      165,
+      32
+    ],
+    "secondary_color": [
+      0,
+      0,
+      128
+    ],
+    "shape": "mask",
+    "filename": "wang_artifact_01.jpg",
+    "image_url": "/static/gallery/wang_artifact_01.jpg"
+  }
+]
